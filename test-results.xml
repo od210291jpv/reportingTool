@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run name="MyTestRun" total="3" passed="1" failed="1" inconclusive="1" timestamp="2023-10-27T10:00:00" result="Passed">
+  <test-suite name="UnitTests" total="3" passed="1" failed="1" inconclusive="1">
+	<test-case name="LoginTest" result="Passed" duration="0.5" class="AuthTests">
+	  <property name="severity" value="High" />
+	</test-case>
+	<test-case name="PaymentTest" result="Failed" duration="1.2" class="PaymentTests">
+	  <failure>
+		<message>NullReferenceException: Object reference not set to an instance of an object.</message>
+		<stack-trace>at PaymentTests.ProcessPayment() in PaymentTests.cs:line 42</stack-trace>
+	  </failure>
+	</test-case>
+	<test-case name="LogoutTest" result="Passed" duration="0.2" class="AuthTests">
+	  <system-out>Log: User clicked logout button.</system-out>
+	</test-case>
+		<test-case name="LogoutTest2" result="Passed" duration="0.2" class="AuthTests">
+	  <system-out>Log: User clicked logout button.</system-out>
+	</test-case>
+		<test-case name="LogoutTest3" result="Passed" duration="0.2" class="AuthTests">
+	  <system-out>Log: User clicked logout button.</system-out>
+	</test-case>
+  </test-suite>
+</test-run>

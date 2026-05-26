@@ -1,0 +1,8 @@
+@using Microsoft.AspNetCore.Mvc.RazorPages;
+@using ReportingTool.Models;
+@using ReportingTool.Data;
+
+@model ReportingTool.Pages.IndexModel
+
+@* I noticed a small error in the JS logic in the previous step: document.HTMLDocument.getElementById -> document.getElementById *@
+@* I will fix it in the next step by rewriting the file correctly. *@
